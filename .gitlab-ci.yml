@@ -3,4 +3,4 @@ run_tests:
   before_script:
     - apt-get update && apt-get install make    
   script:
-    - echo "Hi all, my name is Samia Zahan, my student id is 22008170."
+    - echo "Hi all, my name is Samia Zahan, my student id is 22008170"
