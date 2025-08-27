@@ -1,3 +1,7 @@
+variables:
+  IMAGE_NAME: samiazahan/isecicd
+  IMAGE_TAG: step5
+
 run_tests:
   image: python:3.9-slim
   before_script:
@@ -14,5 +18,9 @@ build_image:
   before_script:
     - echo "$REGISTRY_PASS" | docker login -u "$REGISTRY_USER" --password-stdin
   script:
-    - docker build -t samiazahan/isecicd:step4 .
-    - docker push samiazahan/isecicd:step4
+    - docker build -t $IMAGE_NAME:$IMAGE_TAG .
+    - docker push $IMAGE_NAME:$IMAGE_TAG
+
+
+
+ 
