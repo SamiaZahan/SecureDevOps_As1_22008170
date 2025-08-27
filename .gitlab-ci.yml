@@ -14,5 +14,5 @@ build_image:
   before_script:
     - docker login -u samiazahan -p docker244343#
   script:
-    - docker build -t samiazahan/iseicd:step3
-    - docker push samiazahan/iseicd:step3
+    - docker build -t samiazahan/isecicd:step3 .
+    - docker push samiazahan/isecicd:step3
